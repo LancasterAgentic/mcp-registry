@@ -1,0 +1,23 @@
+name: universalmcp
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - integration
+    - gateway
+    - openapi
+    - remote
+about:
+  title: Universal MCP
+  description: Connect any AI client to 195,884+ business and developer software tools through one free Streamable HTTP MCP gateway with OAuth 2.1 and granular per-person permissions.
+  icon: https://universalmcp.app/assets/img/logo-mark-512.png
+remote:
+  transport_type: streamable-http
+  url: https://api.universalmcp.app/mcp
+oauth:
+  - provider: universalmcp
+    secret: universalmcp.personal_access_token
+    env: UNIVERSALMCP_PERSONAL_ACCESS_TOKEN
